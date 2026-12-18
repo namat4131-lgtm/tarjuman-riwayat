@@ -1,0 +1,145 @@
+{
+ "generated": "2026-12-18",
+ "riwayat": [
+  {
+   "id": "hafs",
+   "name": "حفص عن عاصم",
+   "version": "3.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6236,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/hafs.json",
+   "jsonBytes": 1955339,
+   "jsonSha256": "cd23e73b19bcd2ef69c1e022eb096e679bd131fc7d33e82f15ee16edb5ad706e",
+   "fontFile": "fonts/riwayat/kfgqpc-hafs-v30.ttf",
+   "fontBytes": 301356,
+   "fontSha256": "c9dd7e71a454565b13d89e5e6f2663a918acb0a20a23eea31eccb32a3aeec47a",
+   "packageSha256": "db6329e457b912e012160ec1eaa5cf15bd2116f47ea0f466a6c8951ea5f95c29",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/hafs"
+  },
+  {
+   "id": "warsh",
+   "name": "ورش عن نافع",
+   "version": "3.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6214,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/warsh.json",
+   "jsonBytes": 2005173,
+   "jsonSha256": "4b887f166a97b5427a6a4415899e6b98b3d6d21b027e447cd7b83c2569320409",
+   "fontFile": "fonts/riwayat/kfgqpc-warsh-v30.ttf",
+   "fontBytes": 251240,
+   "fontSha256": "3bbbc5322c3f6d7db55747500d81ee3717431c56f830cf141afde957c6410675",
+   "packageSha256": "e5d46d18336b16eb8d8e3a2585ed5cb7fe9c91b9149a43d7b319069c43fb0777",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/warsh"
+  },
+  {
+   "id": "qalun",
+   "name": "قالون عن نافع",
+   "version": "3.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6214,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/qalun.json",
+   "jsonBytes": 1991502,
+   "jsonSha256": "0aa19491ded531f5037231d3cd0900e6787d059a922d5e2f5fa2fb6028368d8e",
+   "fontFile": "fonts/riwayat/kfgqpc-qalun-v30.ttf",
+   "fontBytes": 261328,
+   "fontSha256": "8a9e3d5e098d861991022b80c4980f6ecacb540a7218aae0052ba82935238d36",
+   "packageSha256": "db8b4aa65797431af98fed3cfb5ed9b402c2f6adef3dbf631dc277f9e7884bae",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/qalun"
+  },
+  {
+   "id": "duri",
+   "name": "الدوري عن أبي عمرو",
+   "version": "2.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6217,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/duri.json",
+   "jsonBytes": 1985947,
+   "jsonSha256": "6957cd6c6c4b19bfbc15ac00b36d7ce48a4ac095d83eafd6a3270918fa3057d5",
+   "fontFile": "fonts/riwayat/kfgqpc-duri-v20.ttf",
+   "fontBytes": 262344,
+   "fontSha256": "3a862f8e4ba9b7fd024e2b74981026eb5a901cb292e2b43766795112a35a6b45",
+   "packageSha256": "89fe6773ada1a8c153d24005453fa8c183bc33919887664c102e5a9c9c2c5e67",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/duri"
+  },
+  {
+   "id": "susi",
+   "name": "السوسي عن أبي عمرو",
+   "version": "3.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6218,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/susi.json",
+   "jsonBytes": 1983525,
+   "jsonSha256": "9fa4d9d8cd6c9a475b3e026109836ae7fd700722b007568a191a07b8cc97b9a3",
+   "fontFile": "fonts/riwayat/kfgqpc-susi-v30.ttf",
+   "fontBytes": 265320,
+   "fontSha256": "307d92fed0c658e4361a522e2907529463831cebfd6c26b805060ab6b28938d1",
+   "packageSha256": "18adbe3965b2836b88802e50f385cad244e3327fbc860d2e3a2cb4b29126acfb",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/susi"
+  },
+  {
+   "id": "shubah",
+   "name": "شعبة عن عاصم",
+   "version": "3.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6236,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/shubah.json",
+   "jsonBytes": 1955360,
+   "jsonSha256": "708fbff436d7a8009141c6ff487435bd8203211e6dfbeb17f485bb03254674b3",
+   "fontFile": "fonts/riwayat/kfgqpc-shubah-v30.ttf",
+   "fontBytes": 247100,
+   "fontSha256": "33d18146ea1a7f6bb61acf580697bb10f816a1273acbd72f2b069ab76c9d7b9b",
+   "packageSha256": "cc65fec3a9f5cd3f16d1369686183b19cfa7dd2d46f551e9933c5aa6d00f3e59",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/shubah"
+  },
+  {
+   "id": "bazzi",
+   "name": "البزي عن ابن كثير",
+   "version": "3.0",
+   "pages": 604,
+   "lineDistribution": {
+    "8": 2,
+    "15": 602
+   },
+   "ayahCount": 6220,
+   "surahTitles": 114,
+   "jsonFile": "data/riwayat/bazzi.json",
+   "jsonBytes": 1963529,
+   "jsonSha256": "badf3c2fd3fa8202d79b2591752f540d61d9e3230e8cdf4feaa7e3fe4242cc77",
+   "fontFile": "fonts/riwayat/kfgqpc-bazzi-v30.ttf",
+   "fontBytes": 251392,
+   "fontSha256": "af5c64eb81cef698f308312ade9a4d3de98a6e3d810aab33b54c7ac51289edf1",
+   "packageSha256": "2fba9493fc4d199a6de44566a7e9cea009a421df48d48499daefa10596be5340",
+   "sourceUrl": "https://qurancomplex.gov.sa/fonts/bazzi"
+  }
+ ]
+}
